@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Afree Auto Like</string>
+    <string name="accessibility_service_label">Afree Auto Like — Assistant d\'accessibilité</string>
+    <string name="accessibility_service_description">Permet à Afree Auto Like de détecter les nouvelles vidéos Afree, vérifier si le bouton Like est déjà activé, effectuer un Like unique sur autorisation explicite de l\'utilisateur et faire défiler automatiquement vers la vidéo suivante. Aucune donnée personnelle n\'est collectée ni envoyée vers un serveur externe.</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Tableau de bord</string>
+    <string name="nav_settings">Paramètres</string>
+
+    <!-- Statuts -->
+    <string name="status_idle">En pause</string>
+    <string name="status_waiting_afree">En attente d\'Afree…</string>
+    <string name="status_watching">Visionnage en cours</string>
+    <string name="status_analyzing">Analyse du bouton Like…</string>
+    <string name="status_scrolling">Défilement automatique…</string>
+    <string name="service_enabled">Service d\'accessibilité actif</string>
+    <string name="service_disabled">Service d\'accessibilité requis</string>
+
+    <!-- Boutons & actions -->
+    <string name="btn_start">START</string>
+    <string name="btn_stop">STOP</string>
+    <string name="btn_enable_accessibility">Activer l\'accessibilité</string>
+    <string name="btn_open_afree">Ouvrir Afree</string>
+    <string name="btn_clear_history">Effacer</string>
+    <string name="btn_reset_stats">Réinitialiser</string>
+    <string name="btn_accept_consent">J\'autorise l\'automatisation</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">État de l\'automatisation</string>
+    <string name="notif_channel_desc">Affiche de façon transparente lorsque Afree Auto Like est actif et permet de l\'arrêter à tout moment.</string>
+    <string name="notif_title_active">Afree Auto Like est actif</string>
+    <string name="notif_action_stop">Arrêter (STOP)</string>
+</resources>

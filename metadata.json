@@ -1,0 +1,6 @@
+{
+  "name": "Afree Auto Like",
+  "description": "Assistant Android intelligent d'accessibilité pour automatiser le visionnage, le défilement et le Like des vidéos Afree avec détection anti-doublon et contrôle explicite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
