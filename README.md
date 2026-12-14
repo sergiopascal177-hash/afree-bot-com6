@@ -35,8 +35,8 @@ Assistant Android intelligent (Kotlin + Jetpack Compose + Material 3) compatible
 L'APK généré se trouve dans :
 - `app/build/outputs/apk/debug/app-debug.apk`
 
-### Option 3 : Compilation et publication automatiques via GitHub Actions
-Le workflow `.github/workflows/android-debug-release.yml` :
-- Restaure `debug.keystore` depuis `debug.keystore.base64` (sans exposer de clé privée hors du dépôt de build debug).
-- Exécute les tests unitaires (`./gradlew testDebugUnitTest`) et compile l'APK Debug (`./gradlew assembleDebug`) avec AGP `9.1.1`.
-- Publie automatiquement l'APK (`Afree-Auto-Like-debug.apk`) dans les artefacts du workflow et sur la page **GitHub Releases** à chaque push sur `main`/`master`, tag `v*` ou déclenchement manuel (`workflow_dispatch`).
+### Option 3 : Compilation automatique via GitHub Actions
+Le workflow `.github/workflows/build-apk.yml` :
+- Utilise le SDK Android déjà préinstallé sur `ubuntu-latest` et accepte automatiquement les licences Android SDK.
+- Configure Java 17, restaure `debug.keystore` depuis `debug.keystore.base64`, exécute les tests unitaires et compile `app/build/outputs/apk/debug/app-debug.apk` via `./gradlew assembleDebug`.
+- Se déclenche automatiquement à chaque `push` ou manuellement depuis l'onglet **Actions** (`workflow_dispatch`), puis met l'APK à disposition dans la section **Artifacts** (`afree-auto-like-debug-apk`).
